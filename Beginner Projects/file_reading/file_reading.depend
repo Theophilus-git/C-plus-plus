@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1740793342 source:c:\users\theop\onedrive\pictures\desktop\c++ codes\beginner projects\file_reading\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+

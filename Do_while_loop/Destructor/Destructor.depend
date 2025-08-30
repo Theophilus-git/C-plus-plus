@@ -1,0 +1,26 @@
+# depslib dependency file v1.0
+1736870987 source:c:\users\theop\onedrive\desktop\c++ codes\destructor\src\childclass.cpp
+	"ChildClass.h"
+
+1736870987 c:\users\theop\onedrive\desktop\c++ codes\destructor\include\childclass.h
+	<iostream>
+	"MotherClass.h"
+	"FatherClass.h"
+
+1736870549 c:\users\theop\onedrive\desktop\c++ codes\destructor\include\motherclass.h
+	<iostream>
+
+1736870987 c:\users\theop\onedrive\desktop\c++ codes\destructor\include\fatherclass.h
+	<iostream>
+
+1736870549 source:c:\users\theop\onedrive\desktop\c++ codes\destructor\src\fatherclass.cpp
+	"FatherClass.h"
+
+1736870549 source:c:\users\theop\onedrive\desktop\c++ codes\destructor\src\motherclass.cpp
+	"MotherClass.h"
+
+1736870987 source:c:\users\theop\onedrive\desktop\c++ codes\destructor\main.cpp
+	<iostream>
+	"ChildClass.h"
+	"MotherClass.h"
+

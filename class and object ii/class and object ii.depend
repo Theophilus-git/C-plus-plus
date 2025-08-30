@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1584205420 source:c:\users\theop\onedrive\desktop\c++ codes\class and object ii\main.cpp
+	<iostream>
+
+1735315755 source:c:\users\theop\onedrive\desktop\c++ codes\class and object ii\src\ghanaiandata.cpp
+	"ghanaianData.h"
+
+1735316152 c:\users\theop\onedrive\desktop\c++ codes\class and object ii\include\ghanaiandata.h
+	<iostream>
+

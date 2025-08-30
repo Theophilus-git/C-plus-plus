@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1731791387 source:c:\users\theop\onedrive\desktop\c++ codes\modulo_sizeof_and_srand\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+

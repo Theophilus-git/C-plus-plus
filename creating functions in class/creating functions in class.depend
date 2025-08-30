@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1735317744 source:c:\users\theop\onedrive\desktop\c++ codes\creating functions in class\main.cpp
+	<iostream>
+	"ghanaian_data.h"
+
+1735317744 c:\users\theop\onedrive\desktop\c++ codes\creating functions in class\include\ghanaian_data.h
+
+1735317286 source:c:\users\theop\onedrive\desktop\c++ codes\creating functions in class\src\ghanaian_data.cpp
+	"ghanaian_data.h"
+	<iostream>
+

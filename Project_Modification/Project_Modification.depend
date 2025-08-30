@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1732131106 source:c:\users\theop\onedrive\desktop\c++ codes\project_modification\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+

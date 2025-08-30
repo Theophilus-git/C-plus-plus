@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1735375719 source:c:\users\theop\onedrive\desktop\c++ codes\composition\src\rectangleclass.cpp
+	"rectangleClass.h"
+
+1735375059 c:\users\theop\onedrive\desktop\c++ codes\composition\include\rectangleclass.h
+	"squareClass.h"
+	<iostream>
+
+1735375764 source:c:\users\theop\onedrive\desktop\c++ codes\composition\src\squareclass.cpp
+	"squareClass.h"
+
+1735375617 c:\users\theop\onedrive\desktop\c++ codes\composition\include\squareclass.h
+	<iostream>
+
+1735375719 source:c:\users\theop\onedrive\desktop\c++ codes\composition\main.cpp
+	<iostream>
+	"rectangleClass.h"
+

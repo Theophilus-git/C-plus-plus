@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\theop\\OneDrive\\Pictures\\Desktop\\C\u002B\u002B codes\\Inheritance\\Inherintance\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30535848-7A1E-4221-9B08-65F5B505CF32}|Inherintance.vcxproj|C:\\Users\\theop\\OneDrive\\Pictures\\Desktop\\C\u002B\u002B codes\\Inheritance\\Inherintance\\Inherintance.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{30535848-7A1E-4221-9B08-65F5B505CF32}|Inherintance.vcxproj|solutionrelative:Inherintance.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inherintance.cpp",
+              "DocumentMoniker": "C:\\Users\\theop\\OneDrive\\Pictures\\Desktop\\C\u002B\u002B codes\\Inheritance\\Inherintance\\Inherintance.cpp",
+              "RelativeDocumentMoniker": "Inherintance.cpp",
+              "ToolTip": "C:\\Users\\theop\\OneDrive\\Pictures\\Desktop\\C\u002B\u002B codes\\Inheritance\\Inherintance\\Inherintance.cpp",
+              "RelativeToolTip": "Inherintance.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwPR4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-01-09T23:15:42.076Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

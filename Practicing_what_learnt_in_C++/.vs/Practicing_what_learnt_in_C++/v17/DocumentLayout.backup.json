@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CODE_WORKS\\C\u002B\u002B codes\\Practicing_what_learnt_in_C\u002B\u002B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8596C68-5850-465A-A214-70BA982CABAB}|..\\Basic_Calc\\Basic_Calc.vcxproj|D:\\CODE_WORKS\\C\u002B\u002B codes\\Basic_Calc\\Basic_Calc.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{899CAF27-0982-4344-B507-20F49BA1F793}|Practicing_what_learnt_in_C\u002B\u002B.vcxproj|D:\\CODE_WORKS\\C\u002B\u002B codes\\Practicing_what_learnt_in_C\u002B\u002B\\Practicing_what_learnt_in_C\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{899CAF27-0982-4344-B507-20F49BA1F793}|Practicing_what_learnt_in_C\u002B\u002B.vcxproj|solutionrelative:Practicing_what_learnt_in_C\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Basic_Calc.cpp",
+              "DocumentMoniker": "D:\\CODE_WORKS\\C\u002B\u002B codes\\Basic_Calc\\Basic_Calc.cpp",
+              "RelativeDocumentMoniker": "..\\Basic_Calc\\Basic_Calc.cpp",
+              "ToolTip": "D:\\CODE_WORKS\\C\u002B\u002B codes\\Basic_Calc\\Basic_Calc.cpp",
+              "RelativeToolTip": "..\\Basic_Calc\\Basic_Calc.cpp",
+              "ViewState": "AgIAAAsAAAAAaGZmZmYkwBcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-29T10:32:21.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Practicing_what_learnt_in_C\u002B\u002B.cpp",
+              "DocumentMoniker": "D:\\CODE_WORKS\\C\u002B\u002B codes\\Practicing_what_learnt_in_C\u002B\u002B\\Practicing_what_learnt_in_C\u002B\u002B.cpp",
+              "RelativeDocumentMoniker": "Practicing_what_learnt_in_C\u002B\u002B.cpp",
+              "ToolTip": "D:\\CODE_WORKS\\C\u002B\u002B codes\\Practicing_what_learnt_in_C\u002B\u002B\\Practicing_what_learnt_in_C\u002B\u002B.cpp",
+              "RelativeToolTip": "Practicing_what_learnt_in_C\u002B\u002B.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-29T09:53:04.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

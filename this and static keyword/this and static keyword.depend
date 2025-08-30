@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1735373498 source:c:\users\theop\onedrive\desktop\c++ codes\this and static keyword\main.cpp
+	"rectangleClass.h"
+
+1735373664 c:\users\theop\onedrive\desktop\c++ codes\this and static keyword\include\rectangleclass.h
+	<iostream>
+
+1735373664 source:c:\users\theop\onedrive\desktop\c++ codes\this and static keyword\src\rectangleclass.cpp
+	"rectangleClass.h"
+	<iostream>
+

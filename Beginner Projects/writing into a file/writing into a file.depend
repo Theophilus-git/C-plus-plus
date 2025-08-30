@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1740869365 source:c:\users\theop\onedrive\pictures\desktop\c++ codes\beginner projects\writing into a file\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+
